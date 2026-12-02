@@ -44,7 +44,7 @@ No participant-level identifiers are hard-coded or loaded from an external file,
   The supplied file (`ukbb_ec_ecac2018_sbayesr_band.snpRes`, from O'Mara's group) is confirmed to be in GRCh37 (its SNP positions match known GRCh37 coordinates, e.g. rs3131969 at chr1:754182), so a GRCh37→GRCh38 liftover was performed to produce it (99.961% success rate, 1,138,676 / 1,139,118 SNPs lifted). 
   The liftover code (`pyliftover`) is included, commented out, in `EC_PRS_Extraction.ipynb`, since the output file already exists.
   You can uncomment to regenerate it from scratch.
-  Neither `prs_weights_hg38.csv` nor the original `ukbb_ec_ecac2018_sbayesr_band.snpRes` is redistributed here (provided for project's purpose, not published as an open-access download)
+  Neither `prs_weights_hg38.csv` nor the original `ukbb_ec_ecac2018_sbayesr_band.snpRes` is redistributed here (provided for this project's purpose, not published as an open-access download); they are not otherwise publicly available, but can be requested directly from the O'Mara group
 
 ## Data and disclosure safety
 
